@@ -19,7 +19,7 @@
             "open_issues": 25,
             "owner": "X-PLUG",
             "repo": "Youku-mPLUG",
-            "stars": 313,
+            "stars": 314,
             "topics": [
               "benchmark",
               "chinese",
@@ -52,7 +52,7 @@
             "open_issues": 4,
             "owner": "PLUM-Lab",
             "repo": "MultiInstruct",
-            "stars": 135,
+            "stars": 134,
             "topics": []
           },
           "first_seen": "2026-08-28T06:11:25.432Z"
@@ -104,7 +104,7 @@
                     "open_issues": 25,
                     "owner": "yxuansu",
                     "repo": "PandaGPT",
-                    "stars": 865,
+                    "stars": 864,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:11:25.432Z"
@@ -143,10 +143,10 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2024-03-05T15:56:06Z",
-                    "open_issues": 65,
+                    "open_issues": 67,
                     "owner": "EvolvingLMMs-Lab",
                     "repo": "Otter",
-                    "stars": 3438,
+                    "stars": 3430,
                     "topics": [
                       "artificial-inteligence",
                       "chatgpt",
@@ -209,7 +209,7 @@
                     "open_issues": 101,
                     "owner": "X-PLUG",
                     "repo": "mPLUG-Owl",
-                    "stars": 2537,
+                    "stars": 2533,
                     "topics": [
                       "alpaca",
                       "chatbot",
@@ -251,7 +251,7 @@
                     "open_issues": 499,
                     "owner": "salesforce",
                     "repo": "LAVIS",
-                    "stars": 11253,
+                    "stars": 11247,
                     "topics": [
                       "deep-learning",
                       "deep-learning-library",
@@ -284,7 +284,7 @@
                     "open_issues": 499,
                     "owner": "salesforce",
                     "repo": "LAVIS",
-                    "stars": 11253,
+                    "stars": 11247,
                     "topics": [
                       "deep-learning",
                       "deep-learning-library",
@@ -338,7 +338,7 @@
                     "open_issues": 22,
                     "owner": "open-mmlab",
                     "repo": "Multimodal-GPT",
-                    "stars": 1515,
+                    "stars": 1512,
                     "topics": [
                       "flamingo",
                       "gpt",
@@ -384,11 +384,11 @@
                     "id": 198350484,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-09-21T03:27:00Z",
-                    "open_issues": 691,
+                    "last_commit": "2026-12-23T09:25:00Z",
+                    "open_issues": 690,
                     "owner": "microsoft",
                     "repo": "unilm",
-                    "stars": 22254,
+                    "stars": 22256,
                     "topics": [
                       "beit",
                       "beit-3",
@@ -430,7 +430,7 @@
                     "open_issues": 11,
                     "owner": "OFA-Sys",
                     "repo": "ONE-PEACE",
-                    "stars": 1061,
+                    "stars": 1059,
                     "topics": [
                       "audio-language",
                       "contrastive-loss",
@@ -460,7 +460,7 @@
                     "open_issues": 15,
                     "owner": "phellonchen",
                     "repo": "X-LLM",
-                    "stars": 316,
+                    "stars": 315,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:11:25.432Z"
@@ -478,10 +478,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2024-08-12T09:52:38Z",
-                    "open_issues": 1140,
+                    "open_issues": 1141,
                     "owner": "haotian-liu",
                     "repo": "LLaVA",
-                    "stars": 25101,
+                    "stars": 25103,
                     "topics": [
                       "chatbot",
                       "chatgpt",
@@ -513,10 +513,10 @@
                     "language": "Python",
                     "license": "NOASSERTION",
                     "last_commit": "2024-01-06T02:41:20Z",
-                    "open_issues": 262,
+                    "open_issues": 263,
                     "owner": "chenfei-wu",
                     "repo": "TaskMatrix",
-                    "stars": 33874,
+                    "stars": 33835,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:11:25.432Z"
@@ -537,7 +537,7 @@
                     "open_issues": 5,
                     "owner": "kohjingyu",
                     "repo": "fromage",
-                    "stars": 481,
+                    "stars": 479,
                     "topics": [
                       "computer-vision",
                       "large-language-models",
@@ -563,7 +563,7 @@
                     "open_issues": 113,
                     "owner": "OFA-Sys",
                     "repo": "OFA",
-                    "stars": 2556,
+                    "stars": 2552,
                     "topics": [
                       "chinese",
                       "image-captioning",
@@ -603,7 +603,7 @@
                     "open_issues": 114,
                     "owner": "JIA-Lab-research",
                     "repo": "LISA",
-                    "stars": 2695,
+                    "stars": 2699,
                     "topics": [
                       "large-language-model",
                       "llm",
@@ -649,11 +649,11 @@
                     "id": 198350484,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-09-21T03:27:00Z",
-                    "open_issues": 691,
+                    "last_commit": "2026-12-23T09:25:00Z",
+                    "open_issues": 690,
                     "owner": "microsoft",
                     "repo": "unilm",
-                    "stars": 22254,
+                    "stars": 22256,
                     "topics": [
                       "beit",
                       "beit-3",
@@ -719,7 +719,7 @@
                     "open_issues": 145,
                     "owner": "CASIA-LMC-Lab",
                     "repo": "FastSAM",
-                    "stars": 8452,
+                    "stars": 8471,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:11:25.432Z"
@@ -761,7 +761,7 @@
                     "open_issues": 60,
                     "owner": "baaivision",
                     "repo": "Painter",
-                    "stars": 2597,
+                    "stars": 2596,
                     "topics": [
                       "cvpr2023",
                       "generalist-model",
@@ -790,7 +790,7 @@
                     "open_issues": 69,
                     "owner": "DAMO-NLP-SG",
                     "repo": "Video-LLaMA",
-                    "stars": 3139,
+                    "stars": 3137,
                     "topics": [
                       "blip2",
                       "cross-modal-pretraining",
@@ -820,7 +820,7 @@
                     "open_issues": 60,
                     "owner": "baaivision",
                     "repo": "Painter",
-                    "stars": 2597,
+                    "stars": 2596,
                     "topics": [
                       "cvpr2023",
                       "generalist-model",
@@ -849,7 +849,7 @@
                     "open_issues": 20,
                     "owner": "OpenGVLab",
                     "repo": "VisionLLM",
-                    "stars": 1153,
+                    "stars": 1155,
                     "topics": [
                       "generalist-model",
                       "large-language-models",
@@ -874,7 +874,7 @@
                     "open_issues": 41,
                     "owner": "ZrrSkywalker",
                     "repo": "Personalize-SAM",
-                    "stars": 1681,
+                    "stars": 1678,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:11:25.432Z"
@@ -892,10 +892,10 @@
                     "language": "Jupyter Notebook",
                     "license": "Apache-2.0",
                     "last_commit": "2024-09-18T17:46:55Z",
-                    "open_issues": 599,
+                    "open_issues": 610,
                     "owner": "facebookresearch",
                     "repo": "segment-anything",
-                    "stars": 55213,
+                    "stars": 55331,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:11:25.432Z"
@@ -1000,7 +1000,7 @@
                     "open_issues": 8,
                     "owner": "real-stanford",
                     "repo": "scalingup",
-                    "stars": 412,
+                    "stars": 415,
                     "topics": [
                       "language-model",
                       "robotics",
@@ -1025,7 +1025,7 @@
                     "open_issues": 72,
                     "owner": "OpenMotionLab",
                     "repo": "MotionGPT",
-                    "stars": 2008,
+                    "stars": 2016,
                     "topics": [
                       "3d-generation",
                       "chatgpt",
@@ -1110,7 +1110,7 @@
                     "open_issues": 2,
                     "owner": "blazejosinski",
                     "repo": "lm_nav",
-                    "stars": 271,
+                    "stars": 269,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:11:25.432Z"
@@ -1138,7 +1138,7 @@
                     "open_issues": 109,
                     "owner": "microsoft",
                     "repo": "LLaVA-Med",
-                    "stars": 2244,
+                    "stars": 2242,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:11:25.432Z"
@@ -1211,7 +1211,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T17:37:41.534Z",
+    "last_updated": "2027-01-02T02:44:51.150Z",
     "original_repository_info": {
       "archived": false,
       "description": "Reading list for Multimodal Large Language Models ",
